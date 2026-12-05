@@ -19,6 +19,7 @@ https://megazepp.github.io/new-years-eve-game-night/
 - Per-correct-term scoring for Montagsmaler
 - Editable team names and a local demo reset
 - Responsive mobile navigation
+- Six custom SVG illustrations in `assets/` (fireworks hero plus five game visuals)
 
 ## Important: prototype status
 
