@@ -81,6 +81,32 @@ body:before{opacity:.12}
 @media(max-width:850px){.hero{min-height:640px;padding:70px 26px 58px;background-position:58% center}.hero-art{display:none}.grid-main{grid-template-columns:1fr}.games-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.game-card{min-height:300px}.game-art{height:155px}.section-head,.grid-main,.games-grid,.rule-strip,.bottom-note{margin-left:18px;margin-right:18px}.topbar{padding:0 18px}.nav{justify-content:space-around;gap:0}.nav button{padding:8px 10px}}
 @media(max-width:430px){.hero h1{font-size:58px}.games-grid{grid-template-columns:1fr 1fr}.game-card{min-height:270px}.game-art{height:125px}.rule-strip{grid-template-columns:1fr 1fr}}
 
+
+/* FULL-BLEED NEW YEAR SHOW ART DIRECTION */
+:root{--bg:#050916;--panel:#0d1730;--panel2:#14213e;--line:rgba(255,255,255,.13);--gold:#ffd477;--gold2:#fff0bd;--muted:#a9b5ce;--white:#fffaf0;--shadow:0 28px 90px rgba(0,0,0,.48)}
+body{background:#050916;color:var(--white)}
+body:before{opacity:.13}
+header,.topbar,.nav,.tabs{backdrop-filter:blur(18px)}
+main,.app,.shell{max-width:1480px}
+.hero{position:relative;isolation:isolate;min-height:min(78vh,780px);display:flex;align-items:flex-end;overflow:hidden;border:1px solid rgba(255,220,150,.25);border-radius:0 0 34px 34px;padding:clamp(28px,6vw,84px);margin:0 0 42px;background:#070d20 url('assets/hero-stage.svg') center 54%/cover no-repeat;box-shadow:0 35px 100px rgba(0,0,0,.55)}
+.hero:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(3,8,22,.94) 0%,rgba(3,8,22,.67) 43%,rgba(3,8,22,.08) 100%),linear-gradient(0deg,rgba(3,8,22,.75),transparent 58%)}
+.hero h1{font-family:'Playfair Display',Georgia,serif;font-size:clamp(3.4rem,9vw,8.5rem);line-height:.91;letter-spacing:-.055em;max-width:900px;text-shadow:0 8px 40px #000}
+.hero p{font-size:clamp(1rem,1.8vw,1.3rem);max-width:560px;color:#e3e7f2}
+.hero .eyebrow,.eyebrow{letter-spacing:.24em;text-transform:uppercase;color:var(--gold);font-size:.72rem;font-weight:800}
+.hero .button,button,.btn{border-radius:999px;min-height:48px;font-weight:800;letter-spacing:.02em}
+section,.view,.panel{scroll-margin-top:20px}
+.card,.game-card,.stat,.leader-card,.score-card,.team-card,.panel,.view-card{border:1px solid rgba(255,220,150,.15);background:linear-gradient(145deg,rgba(20,32,60,.94),rgba(8,15,34,.96));border-radius:22px;box-shadow:0 18px 55px rgba(0,0,0,.24)}
+.game-card{overflow:hidden;transition:transform .25s,border-color .25s,box-shadow .25s}
+.game-card:hover{transform:translateY(-7px);border-color:rgba(255,212,119,.6);box-shadow:0 28px 70px rgba(0,0,0,.42)}
+.game-card img,.game-card svg{max-height:230px;object-fit:cover}
+h1,h2,h3{letter-spacing:-.035em}
+h2{font-family:'Playfair Display',Georgia,serif;font-size:clamp(2rem,4vw,3.5rem)}
+nav a,.nav a{font-weight:800}
+button.primary,.primary,.btn-primary{background:linear-gradient(135deg,#ffe6a0,#d69b3d);color:#17101a;border:0;box-shadow:0 8px 28px rgba(228,171,72,.25)}
+input,.field,select{background:#091329!important;border:1px solid rgba(255,255,255,.18)!important;color:#fff!important;border-radius:12px!important}
+.score,.big-score,.stat strong{font-variant-numeric:tabular-nums;color:var(--gold2)}
+@media(max-width:700px){.hero{min-height:74vh;border-radius:0 0 24px 24px;padding:28px 22px;background-position:61% center}.hero:before{background:linear-gradient(90deg,rgba(3,8,22,.86),rgba(3,8,22,.28)),linear-gradient(0deg,rgba(3,8,22,.8),transparent 70%)}.hero h1{font-size:clamp(3.2rem,17vw,5.4rem)}}
+
 </style>
 </head>
 <body>
